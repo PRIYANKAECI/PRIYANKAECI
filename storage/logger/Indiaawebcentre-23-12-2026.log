@@ -1,0 +1,8 @@
+2026-12-23 18:15:16 | 10.247.137.126 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | OTP | SEND_OTP | 10.247.219.232 | SUCCESS | OTP Send successfully
+2026-12-23 18:16:02 | 10.247.137.126 | 6 | XXX-XXX-8250 | WebApp | Indiaawebcentre | Login | USER_LOGIN | 10.247.219.232 | SUCCESS | OTP validated successfully
+2026-12-23 18:16:02 | 10.247.137.126 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | Login | USER_LOGIN | 10.247.219.232 | SUCCESS | User Login successfully
+2026-12-23 18:16:13 | 10.247.137.126 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | LOGOUT | USER_LOGOUT | 10.247.219.232 | SUCCESS | LOGOUT successfully
+2026-12-23 18:29:53 | 10.246.109.54 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | OTP | SEND_OTP | 10.246.24.20 | SUCCESS | OTP Send successfully
+2026-12-23 18:30:28 | 10.246.109.54 | 6 | XXX-XXX-8250 | WebApp | Indiaawebcentre | Login | USER_LOGIN | 10.246.24.20 | SUCCESS | OTP validated successfully
+2026-12-23 18:30:28 | 10.246.109.54 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | Login | USER_LOGIN | 10.246.24.20 | SUCCESS | User Login successfully
+2026-12-23 18:30:48 | 10.246.109.54 | 6 | web*******r@***.gov.in | WebApp | Indiaawebcentre | LOGOUT | USER_LOGOUT | 10.246.24.20 | SUCCESS | LOGOUT successfully

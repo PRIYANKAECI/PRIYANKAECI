@@ -1,0 +1,49 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    RewriteRule ^admin/log_on(/.*)?$ - [F,L,NC]
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Send Requests To Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+
+</IfModule>
+<IfModule mod_headers.c>
+	Header always edit Set-Cookie ^(.*)$ $1;HttpOnly;Secure;SameSite=Strict
+	Header set Access-Control-Allow-Origin "https://indiaawebcentre.org"
+	#Header set Clear-Site-Data "\"cookies\""
+	#Header set Clear-Site-Data "*"
+	Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+
+
+	#Header Set Content-Security-Policy "default-src 'none'; font-src 'self'; style-src 'self'; script-src 'self' 'unsafe-eval';  img-src 'self' data:; connect-src 'self'; object-src 'none';  base-uri 'self'; form-action 'self'; frame-src 'self' https://www.youtube.com/embed/Nn-b4Uf9QZs;  media-src 'self'; script-src-attr 'self' 'unsafe-inline'; script-src-elem 'self' 'unsafe-inline'; style-src-attr 'self' 'unsafe-inline' 'unsafe-eval'  'strict-dynamic'; style-src-elem 'self' 'unsafe-inline' 'unsafe-eval'"
+
+
+
+
+</IFModule>
+
+SetEnvIf Host "^indiaawebcentre\.org$" valid_host
+
+<RequireAll>
+    Require env valid_host
+</RequireAll>
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} !^indiaawebcentre\.org$ [NC]
+RewriteRule . - [R=400,L]
+RequestHeader unset Referer
